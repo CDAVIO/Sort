@@ -179,7 +179,7 @@ Your photos and videos never leave your device: SORT reads them on your computer
 
 ## Earn with SORT
 
-Recommend SORT and earn 15% to 20% of every sale you bring: [Affiliate Program](https://sort.cdav.io/affiliate).
+Recommend SORT and earn 15% of every sale you bring. Apply to the [Affiliate Program](https://sort.cdav.io/affiliate).
 
 ## Found a problem?
 
