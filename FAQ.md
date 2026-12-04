@@ -43,7 +43,7 @@ English, Română, Deutsch, Français, Italiano, 한국어 and 中文.
 Yes, a tutorial in sign language is coming soon on [How it works](https://sort.cdav.io/how-it-works).
 
 **Can I earn by recommending it?**
-Yes. Apply to the [Affiliate Program](https://sort.cdav.io/affiliate): once approved, you earn 15% of every year of SORT your referrals buy, for 24 months.
+Yes. Apply to the [Affiliate Program](https://sort.cdav.io/affiliate): once approved, you earn a commission on every year of SORT your referrals buy, and again when they renew. Partnerships: hello@cdav.io.
 
 **Found a problem?**
 [Report it here](https://sort.cdav.io/#report). Every report is read.
