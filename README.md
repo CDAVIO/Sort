@@ -118,7 +118,7 @@ Thousands of files in one folder, named by whatever the camera felt like. SORT o
 - **Screenshots get their own folder**, out of the way of real photos.
 - **Built for big libraries**: 100 GB uses about as much memory as 100 MB. Scanning reads only each file's header.
 - **Your own photos on screen**: the scan and the sort show thumbnails of your pictures and frames from your clips.
-- **Updates itself**, in light and dark, in English, Română, Deutsch, Français, Italiano, 한국어 and 中文.
+- **Updates itself**, in light and dark.
 
 ### Supported formats
 
