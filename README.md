@@ -157,9 +157,10 @@ Both check the file's SHA-256 fingerprint before installing anything. Full walkt
 |---|---|
 | **Try it free** | 24 hours of Copy and Move, no card needed |
 | **One payment** | Copy, Move and Find duplicates for good, on every Mac and PC you own, updates included |
+| **No usage limits** | Sort 100 photos or 100,000, as often as you like |
 | **Never expires** | Nothing renews, nothing is charged again |
-| **Changed your mind?** | Refund within 14 days, from your account |
-| **For comparison** | A typical AI subscription is 20 $ a month, 240 $ a year |
+| **Refunds** | None. All sales are final, so try it free for 24 hours first |
+| **Compared with AI apps** | Many charge about 20 € a month and cap how much you use: 720 € in 3 years. SORT is 45 € once, with no limit |
 
 Pay with card, Apple Pay or Google Pay through Stripe. New members often get an introductory offer on [sort.cdav.io/pricing](https://sort.cdav.io/pricing).
 
