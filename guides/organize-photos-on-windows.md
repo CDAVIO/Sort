@@ -8,7 +8,7 @@ Your Pictures folder, a phone backup or an external drive full of `IMG_`, `DSC_`
 
 - Windows 10 or Windows 11.
 - The folder with your photos: `Pictures`, an Android or iPhone backup, an SD card or a USB drive.
-- [SORT](https://sort.cdav.io/#download). The first 7 days are free.
+- [SORT](https://sort.cdav.io/#download). The first 24 hours are free.
 
 ## Step by step
 

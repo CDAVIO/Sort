@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://sort.cdav.io/#download"><img src="https://img.shields.io/badge/Download-macOS-ffd905?style=for-the-badge&logo=apple&logoColor=111111&labelColor=111111" alt="Download SORT for macOS"></a>
   <a href="https://sort.cdav.io/#download"><img src="https://img.shields.io/badge/Download-Windows-ffd905?style=for-the-badge&logo=windows&logoColor=111111&labelColor=111111" alt="Download SORT for Windows"></a>
-  <a href="https://sort.cdav.io/pricing"><img src="https://img.shields.io/badge/7_days-free-ffffff?style=for-the-badge&labelColor=111111" alt="Try SORT 7 days free"></a>
+  <a href="https://sort.cdav.io/pricing"><img src="https://img.shields.io/badge/24_hours-free-ffffff?style=for-the-badge&labelColor=111111" alt="Try SORT 24 hours free"></a>
 </p>
 
 <p align="center">
@@ -149,15 +149,15 @@ irm https://sort.cdav.io/install.ps1 | iex
 
 Both check the file's SHA-256 fingerprint before installing anything. Full walkthrough with every warning explained: [Install SORT on Mac and Windows](guides/install-sort-on-mac-and-windows.md).
 
-## One price. A whole year.
+## Pay once. It never expires.
 
-<p align="center"><b>45 € per year</b>, VAT included. Not per month.</p>
+<p align="center"><b>45 € once</b>, VAT included. No subscription, no year, no month.</p>
 
 | | |
 |---|---|
-| **Try it free** | 7 days of Copy and Move, no card needed |
-| **One payment** | Copy, Move and Find duplicates for 365 days, on every Mac and PC you own |
-| **No subscription trap** | Nothing renews by itself |
+| **Try it free** | 24 hours of Copy and Move, no card needed |
+| **One payment** | Copy, Move and Find duplicates for good, on every Mac and PC you own, updates included |
+| **Never expires** | Nothing renews, nothing is charged again |
 | **Changed your mind?** | Refund within 14 days, from your account |
 | **For comparison** | A typical AI subscription is 20 $ a month, 240 $ a year |
 

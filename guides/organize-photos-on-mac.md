@@ -8,7 +8,7 @@ Thousands of `IMG_` files in Downloads, a Photos export or an old iPhone backup?
 
 - A Mac with an Apple chip (M1 and newer) or Intel, on a recent macOS.
 - The folder with your photos: a camera roll copied from an iPhone, a **Photos → File → Export** folder, an SD card, or an external drive.
-- [SORT](https://sort.cdav.io/#download). The first 7 days are free.
+- [SORT](https://sort.cdav.io/#download). The first 24 hours are free.
 
 ## Step by step
 

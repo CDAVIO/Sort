@@ -4,10 +4,10 @@
 SORT is a desktop photo organizer for macOS and Windows. It sorts photos and videos into folders by camera, date and place, renames them, and finds duplicate photos. Everything runs on your computer.
 
 **Is there a free version?**
-Every new account gets 7 days of Copy and Move for free, with no card. Find duplicates and the full year are part of the yearly plan.
+Every new account gets 24 hours of Copy and Move for free, with no card. Find duplicates comes with the purchase.
 
 **How much does it cost?**
-45 € per year, VAT included, for every Mac and PC you own. Nothing renews by itself. Refund within 14 days, from your account. Businesses with a valid EU VAT number can pay without VAT. [Pricing](https://sort.cdav.io/pricing).
+45 € once, VAT included, for every Mac and PC you own. It is a one-time purchase that never expires: no subscription, nothing renews. Refund within 14 days, from your account. Businesses with a valid EU VAT number can pay without VAT. [Pricing](https://sort.cdav.io/pricing).
 
 **How do I pay?**
 Card, Apple Pay or Google Pay, through Stripe. SORT never sees your card.
@@ -40,11 +40,11 @@ Large ones. 100 GB uses about as much memory as 100 MB, because scanning reads o
 Yes, a tutorial in sign language is coming soon on [How it works](https://sort.cdav.io/how-it-works).
 
 **Can I earn by recommending it?**
-Yes. Apply to the [Affiliate Program](https://sort.cdav.io/affiliate): once approved, you earn a commission on every year of SORT your referrals buy, and again when they renew. Partnerships: hello@cdav.io.
+Yes. Apply to the [Affiliate Program](https://sort.cdav.io/affiliate): once approved, you earn a commission on every SORT purchase made through your link. Partnerships: hello@cdav.io.
 
 **Found a problem?**
 [Report it here](https://sort.cdav.io/#report). Every report is read.
 
 ---
 
-[Back to SORT](README.md) · [Guides](guides/) · [Download SORT, 7 days free](https://sort.cdav.io/#download)
+[Back to SORT](README.md) · [Guides](guides/) · [Download SORT, 24 hours free](https://sort.cdav.io/#download)

@@ -13,4 +13,4 @@ Short, practical guides for cleaning up a photo library with [SORT](https://sort
 
 <p align="center"><img src="../images/tutorial.gif" alt="SORT tutorial in 6 steps: install, sign in, pick a folder, choose the folders, Copy Move or Find duplicates, sort" width="100%"></p>
 
-[Back to SORT](../README.md) · [Download SORT, 7 days free](https://sort.cdav.io/#download)
+[Back to SORT](../README.md) · [Download SORT, 24 hours free](https://sort.cdav.io/#download)
