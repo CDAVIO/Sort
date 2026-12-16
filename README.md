@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://sort.cdav.io/#download"><img src="https://img.shields.io/badge/Download-macOS-ffd905?style=for-the-badge&logo=apple&logoColor=111111&labelColor=111111" alt="Download SORT for macOS"></a>
   <a href="https://sort.cdav.io/#download"><img src="https://img.shields.io/badge/Download-Windows-ffd905?style=for-the-badge&logo=windows&logoColor=111111&labelColor=111111" alt="Download SORT for Windows"></a>
-  <a href="https://sort.cdav.io/pricing"><img src="https://img.shields.io/badge/24_hours-free-ffffff?style=for-the-badge&labelColor=111111" alt="Try SORT 24 hours free"></a>
+  <a href="https://sort.cdav.io/pricing"><img src="https://img.shields.io/badge/24_hours-free-ffffff?style=for-the-badge&labelColor=111111" alt="Try SORT free for 24 hours"></a>
 </p>
 
 <p align="center">
@@ -34,9 +34,9 @@
 <p align="center"><img src="images/tutorial.gif" alt="SORT tutorial: 1 install with one line in Terminal or PowerShell, 2 sign in with Google or email, 3 pick a folder, 4 choose Device / Year / Month, 5 choose Copy, Move or Find duplicates, 6 press Sort my photos and 4,012 photos are sorted in 4 minutes" width="100%"></p>
 
 1. **Install.** Paste one line in Terminal (Mac) or PowerShell (Windows), or download the `.dmg` / installer from [sort.cdav.io](https://sort.cdav.io/#download). [Step-by-step install guide](guides/install-sort-on-mac-and-windows.md).
-2. **Sign in.** Use Google or email. Your 7 free days start, with no card needed.
+2. **Sign in.** Use Google or email. Your free 24 hours start, with no card required.
 3. **Pick a folder.** Choose your camera roll, a phone backup, an external drive or any folder. SORT reads each file's camera, date and GPS on your computer. Nothing is uploaded.
-4. **Choose the folders.** ★ **Device / Year / Month** is the favourite. There are also Year / Month, Year / Month / Day, Location / Year / Month / Day, Type / Year / Month, or Custom: build your own from device, year, month, day, city, country and file type. Rename the files too if you like, for example `iPhone_2026-07-14_0001.heic`.
+4. **Choose the folders.** ★ **Device / Year / Month** is the favorite. There are also Year / Month, Year / Month / Day, Location / Year / Month / Day, Type / Year / Month, or Custom: build your own from device, year, month, day, city, country and file type. Rename the files too if you like, for example `iPhone_2026-07-14_0001.heic`.
 5. **Copy, Move or Find duplicates.** Choose what happens to your originals ([explained below](#copy-move-or-find-duplicates)). Not sure? Turn on **Dry run**: you see every folder and nothing is written.
 6. **Sort.** Press **Sort my photos**. Each photo flies into its folder, and you see the result when it lands. About 4 minutes for 4,000 photos.
 
@@ -48,9 +48,9 @@
 |---|---|---|
 | **1 · Copy** | Your originals stay where they are. SORT writes sorted copies into new folders. | You want the safest option, or you sort to another drive. |
 | **2 · Move** | Each photo moves into its folder. The old pile is gone and no space is used twice. On the same drive it finishes in seconds. | Your disk is full, or you already have a backup. |
-| **3 · Find duplicates** | SORT finds the same photo kept twice, even a smaller copy WhatsApp sent back. The original stays; the copies go to a `Duplicates` folder. | Your library grew from backups, chats and exports. |
+| **3 · Find duplicates** | SORT finds the same photo kept twice, even a smaller copy saved from WhatsApp. The original stays; the copies go to a `Duplicates` folder. | Your library grew from backups, chats and exports. |
 
-Move removes an original only after its copy has been written and its size checked. Nothing is ever deleted for good: copies go to a folder or to the Trash, and you decide. Read more in [Copy vs Move](guides/copy-vs-move.md) and [Find duplicate photos](guides/find-duplicate-photos.md).
+Between drives, Move removes an original only after its copy has been written and its size checked. Nothing is ever permanently deleted: copies go to a folder or to the Trash, and you decide. Read more in [Copy vs Move](guides/copy-vs-move.md) and [Find duplicate photos](guides/find-duplicate-photos.md).
 
 ## Watch SORT in 30 seconds
 
@@ -86,7 +86,7 @@ Thousands of files in one folder, named by whatever the camera felt like. SORT o
 ## Who uses SORT
 
 - **Families**: years of kids, holidays and birthdays from three phones in one tidy archive.
-- **Travellers**: every trip sorted by country, city and day, straight from the GPS in each photo.
+- **Travelers**: every trip sorted by country, city and day, straight from the GPS in each photo.
 - **Pet owners**: thousands of photos of the dog or the cat, finally in folders by year and month.
 - **Gym and fitness**: progress photos in order by date, so the change is easy to see.
 - **Car lovers and photographers**: Canon, Sony, Nikon, DJI drone and GoPro files kept apart by camera, raw files included.
@@ -141,7 +141,7 @@ Get SORT from **[sort.cdav.io](https://sort.cdav.io/#download)**. The page picks
 curl -fsSL https://sort.cdav.io/install.sh | bash
 ```
 
-**Fastest on Windows**: open PowerShell and paste. No administrator needed.
+**Fastest on Windows**: open PowerShell and paste. No administrator rights needed.
 
 ```powershell
 irm https://sort.cdav.io/install.ps1 | iex
@@ -149,18 +149,18 @@ irm https://sort.cdav.io/install.ps1 | iex
 
 Both check the file's SHA-256 fingerprint before installing anything. Full walkthrough with every warning explained: [Install SORT on Mac and Windows](guides/install-sort-on-mac-and-windows.md).
 
-## Pay once. It never expires.
+## One payment. Yours for life.
 
-<p align="center"><b>45 € once</b>, VAT included. No subscription, no year, no month.</p>
+<p align="center"><b>€45 once</b>, VAT included. No subscription, no renewals.</p>
 
 | | |
 |---|---|
-| **Try it free** | 24 hours of Copy and Move, no card needed |
-| **One payment** | Copy, Move and Find duplicates for good, on every Mac and PC you own, updates included |
+| **Try it free** | 24 hours of Copy and Move, no card required |
+| **One payment** | Copy, Move and Find duplicates on every Mac and PC you own, with all future updates included |
 | **No usage limits** | Sort 100 photos or 100,000, as often as you like |
-| **Never expires** | Nothing renews, nothing is charged again |
-| **Refunds** | None. All sales are final, so try it free for 24 hours first |
-| **Compared with AI apps** | Many charge about 20 € a month and cap how much you use: 720 € in 3 years. SORT is 45 € once, with no limit |
+| **Yours for life** | No expiration date, no renewals, no further charges |
+| **Refunds** | All sales are final, so try it free for 24 hours first |
+| **Compared with AI apps** | Many charge around €20 a month and cap your usage: €720 over 3 years. SORT is €45 once, with no limits |
 
 Pay with card, Apple Pay or Google Pay through Stripe. New members often get an introductory offer on [sort.cdav.io/pricing](https://sort.cdav.io/pricing).
 
@@ -184,7 +184,7 @@ Recommend SORT and earn a commission on every sale you bring, at a rate set when
 
 ## Found a problem?
 
-[Report it here](https://sort.cdav.io/#report). Every report is read, and you get an answer when the fix is out.
+[Report it here](https://sort.cdav.io/#report). Every report is read, and you will hear from us when the fix is released.
 
 ---
 

@@ -21,7 +21,7 @@ Each photo goes straight into its folder. SORT removes an original only after it
 
 ## Find duplicates
 
-The same photo kept twice, even a smaller copy WhatsApp sent back, is found by comparing the pictures themselves. The copies go to a `Duplicates` folder or the Trash, never deleted for good. See [Find duplicate photos](find-duplicate-photos.md).
+The same photo kept twice, even a smaller copy saved from WhatsApp, is found by comparing the pictures themselves. The copies go to a `Duplicates` folder or the Trash, and are never permanently deleted. See [Find duplicate photos](find-duplicate-photos.md).
 
 ## Not sure? Use a dry run
 

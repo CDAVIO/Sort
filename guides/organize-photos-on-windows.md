@@ -2,7 +2,7 @@
 
 Your Pictures folder, a phone backup or an external drive full of `IMG_`, `DSC_` and `PXL_` files? This is how to organize photos on Windows into folders by camera, date and place in a few minutes, offline.
 
-<p align="center"><img src="../images/copy-move-duplicates.gif" alt="Copy keeps the originals, Move frees the space, Find duplicates sets the copies aside" width="100%"></p>
+<p align="center"><img src="../images/copy-move-duplicates.gif" alt="Copy keeps the originals, Move frees up space, Find duplicates sets the copies aside" width="100%"></p>
 
 ## What you need
 

@@ -29,7 +29,7 @@ SORT installs in one line, or from a normal download. Every warning you might se
    ```powershell
    irm https://sort.cdav.io/install.ps1 | iex
    ```
-3. SORT downloads, the fingerprint is checked, and it installs for your user. No administrator needed.
+3. SORT downloads, the fingerprint is checked, and it installs for your user. No administrator rights needed.
 
 ## Windows: the installer or the portable app
 
@@ -37,7 +37,7 @@ Download from [sort.cdav.io](https://sort.cdav.io/#download). If Windows says th
 
 ## After installing
 
-Open SORT and sign in with Google or email. Your **7 free days** of Copy and Move start right away, with no card needed. Then follow the [Mac guide](organize-photos-on-mac.md) or the [Windows guide](organize-photos-on-windows.md).
+Open SORT and sign in with Google or email. Your **free 24 hours** of Copy and Move start right away, with no card required. Then follow the [Mac guide](organize-photos-on-mac.md) or the [Windows guide](organize-photos-on-windows.md).
 
 SORT updates itself: **Settings → Check for updates**, or let it check on its own.
 

@@ -17,7 +17,7 @@ Thousands of `IMG_` files in Downloads, a Photos export or an old iPhone backup?
    curl -fsSL https://sort.cdav.io/install.sh | bash
    ```
    SORT goes into Applications and opens. Prefer a normal download? Get the `.dmg` from [sort.cdav.io](https://sort.cdav.io/#download). See the [install guide](install-sort-on-mac-and-windows.md).
-2. **Sign in** with Google or email. Your 7 free days start.
+2. **Sign in** with Google or email. Your free 24 hours start.
 3. **Pick the folder.** SORT reads every photo's camera, date and GPS on your Mac. HEIC, ProRAW DNG and Live Photos are all understood.
 4. **Choose the folders.** ★ **Device / Year / Month** gives you `iPhone 15 Pro / 2026 / July`. Want trips? Choose **Location / Year / Month / Day**.
 5. **Choose Copy** to keep the originals, or **Move** to free the space. Turn on **Dry run** the first time to see the result without writing anything.

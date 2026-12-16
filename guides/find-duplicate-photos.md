@@ -30,7 +30,7 @@ Photos only: JPG, PNG, HEIC, WebP and raw files. Videos, music and documents are
 
 Online cleaners need your photos on their servers. SORT compares the pictures on your own computer. Read the [Privacy Policy](https://sort.cdav.io/privacy).
 
-Find duplicates comes with the one-time purchase (45 € once, VAT included, never expires). Copy and Move are free for the first 24 hours. [See pricing](https://sort.cdav.io/pricing).
+Find duplicates comes with the one-time purchase (€45 once, VAT included, yours for life). Copy and Move are free for the first 24 hours. [See pricing](https://sort.cdav.io/pricing).
 
 ---
 
