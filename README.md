@@ -149,7 +149,7 @@ irm https://sort.cdav.io/install.ps1 | iex
 
 Both check the file's SHA-256 fingerprint before installing anything. Full walkthrough with every warning explained: [Install SORT on Mac and Windows](guides/install-sort-on-mac-and-windows.md).
 
-## One payment. Yours for life.
+## One payment. Yours to keep.
 
 <p align="center"><b>€45 once</b>, VAT included. No subscription, no renewals.</p>
 
@@ -158,7 +158,7 @@ Both check the file's SHA-256 fingerprint before installing anything. Full walkt
 | **Try it free** | 24 hours of Copy and Move, no card required |
 | **One payment** | Copy, Move and Find duplicates on every Mac and PC you own, with all future updates included |
 | **No usage limits** | Sort 100 photos or 100,000, as often as you like |
-| **Yours for life** | No expiration date, no renewals, no further charges |
+| **Yours to keep** | No expiration date, no renewals, no further charges |
 | **Refunds** | All sales are final, so try it free for 24 hours first |
 | **Compared with AI apps** | Many charge around €20 a month and cap your usage: €720 over 3 years. SORT is €45 once, with no limits |
 

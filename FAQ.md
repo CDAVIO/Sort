@@ -7,7 +7,7 @@ SORT is a desktop photo organizer for macOS and Windows. It sorts photos and vid
 Every new account gets 24 hours of Copy and Move for free, with no card. Find duplicates is part of the full version.
 
 **How much does it cost?**
-€45 once, VAT included, for every Mac and PC you own. It is a one-time purchase that is yours for life: no subscription, no renewals. Businesses with a valid EU VAT number can pay without VAT. [Pricing](https://sort.cdav.io/pricing).
+€45 once, VAT included, for every Mac and PC you own. It is a one-time purchase: no subscription, no renewals. Businesses with a valid EU VAT number can pay without VAT. [Pricing](https://sort.cdav.io/pricing).
 
 **Can I get a refund?**
 No. SORT is a one-time purchase and all sales are final. That is why every account starts with a free 24-hour trial of Copy and Move, with no card required. If anything does not work as described, contact us and we will put it right. [Refunds](https://sort.cdav.io/refund).
