@@ -42,9 +42,6 @@ It simply skips that folder level instead of landing in a junk folder.
 **How big a library can it handle?**
 Large ones. 100 GB uses about as much memory as 100 MB, because scanning reads only each file's header.
 
-**Is a sign-language video coming?**
-Yes, a tutorial in sign language is coming soon on [How it works](https://sort.cdav.io/how-it-works).
-
 **Can I earn by recommending it?**
 Yes. Apply to the [Affiliate Program](https://sort.cdav.io/affiliate): once approved, you earn a commission on every SORT purchase made through your link. Partnerships: hello@cdav.io.
 
